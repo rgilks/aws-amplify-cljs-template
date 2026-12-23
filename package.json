@@ -24,7 +24,7 @@
   },
   "scripts": {
     "update-email-templates": "nbb scripts/update_email_templates.cljs",
-    "update": "ncu --target minor -u && yarn install",
+    "update": "npx --yes npm-check-updates --target minor -u && yarn install",
     "nuke": "rm -rf dist .shadow-cljs node_modules yarn.lock target karma/js report.html",
     "clear": "rm -rf target karma/js report.html",
     "lint": "clj-kondo --lint ./ --dependencies --parallel --copy-configs",
@@ -98,7 +98,6 @@
     "karma-cljs-test": "^0.1.0",
     "karma-junit-reporter": "^2.0.1",
     "nbb": "^1.4.207",
-    "npm-check-updates": "^17.1.18",
     "prettier": "^3.8.3",
     "promise-poller": "^1.9.1",
     "react-test-renderer": "^18.3.1",
